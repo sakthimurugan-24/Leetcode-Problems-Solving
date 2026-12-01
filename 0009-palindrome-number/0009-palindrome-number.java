@@ -1,14 +1,14 @@
 class Solution {
     public boolean isPalindrome(int x) {
-        long n=x;
-        long s=0;
-        if(n<0) return false;
-        while(n>0){
-            s=(s*10)+(n%10);
-            n=n/10;
+        if(x<0) return false;
+        if(x==0) return true;
+        int l=x;
+        int k=0;
+        while(l>0){
+            k=k*10+(l%10);
+            l=l/10;
         }
-        if(s==x) return true;
-        else
-        return false;
+        if(k==x) return true;
+        else return false;
     }
 }
