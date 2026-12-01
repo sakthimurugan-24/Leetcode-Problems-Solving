@@ -7,6 +7,6 @@ class Solution {
         for(int i=0;i<nums.length-k;i++){
             qu.poll();
         }
-        return qu.poll();
+        return qu.peek();
     }
 }
